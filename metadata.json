@@ -1,0 +1,7 @@
+{
+  "name": "GreenTalk - Fun English Lessons",
+  "description": "An engaging, eco-themed interactive English conversation partner powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
